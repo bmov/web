@@ -15,8 +15,8 @@ importers:
         specifier: ^4.3.1
         version: 4.3.1
       '@cap.js/widget':
-        specifier: ^0.1.56
-        version: 0.1.56
+        specifier: ^0.1.65
+        version: 0.1.65
       '@nuxtjs/seo':
         specifier: ^5.3.2
         version: 5.3.2(421f6bf13bf6a4b6c72dc46e193f7ace)
@@ -271,8 +271,8 @@ packages:
       commander:
         optional: true
 
-  '@cap.js/widget@0.1.56':
-    resolution: {integrity: sha512-j640dNNNIF8IWmwqmSx0ihgU8sz/6Jm9mHveeDWUk8aXVqFm+2TSsp5bawtMtgf0aa7rFkmT9p76jrqO1uSEpQ==}
+  '@cap.js/widget@0.1.65':
+    resolution: {integrity: sha512-LjCHN9ReSxihytuuGgfW9JSYNdSpbLQnwtlRHxzheVvjFKH1kGdsDigJKQ9N6yD6mXMNc48Hs9p2jNFpHEDhTg==}
 
   '@capsizecss/unpack@4.0.1':
     resolution: {integrity: sha512-CuNiSqg7+e1cO/GjffyMOm5Tt2jUF9CWHHnvQ/UkqvtkGfHdgwEC0wpmq7fkN3gxwpRnrAN0WzO3vREKmNolMQ==}
@@ -6366,7 +6366,7 @@ snapshots:
       cac: 6.7.14
       citty: 0.2.2
 
-  '@cap.js/widget@0.1.56': {}
+  '@cap.js/widget@0.1.65': {}
 
   '@capsizecss/unpack@4.0.1':
     dependencies:
